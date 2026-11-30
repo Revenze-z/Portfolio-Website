@@ -1,0 +1,97 @@
+body {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #a31515;
+    
+}
+
+h2 {
+    color: #a31515;
+}
+
+nav {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    color: #a31515;
+}
+
+img {
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+button {
+    background-color: #5a0000;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7a0000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+}
+
+th {
+    background-color: #5a0000;
+    padding: 10px
+}
+
+input,
+textarea {
+    width: 100% /*Do not place a semicolon here, type it in the portfolio afterwards.*/;
+    max-width: 500px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #1a1a1a;
+    color: white;
+    border: 1px solid #555;
+}
+
+input[type="submit"] {
+    background-color: #5a0000;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #7a0000;
+}
+
+th, td {
+  padding: 10px; /* space on all sides */
+}
+
+
+img {
+  width: 180px;
+  height: 198px;
+}
+
+
+
+
